@@ -42,7 +42,6 @@ nixos-config/
         └── optional/
             ├── development.nix
             ├── llm-agents.nix
-            ├── hermes-agent.nix
             ├── bitwarden.nix
             └── video-editing.nix
 ```
@@ -58,8 +57,8 @@ nix-gc
 ## Current Hosts
 
 - `hp-laptop`
-  - system: `common`, `gui`, `mullvad`, `plymouth`, `auto-commit`, `portable`, `power-management`, `github-runner`
-  - home: `common`, `development`, `llm-agents`, `photo-editing`, `hermes-agent`, `bitwarden`
+  - system: `common`, `gui`, `mullvad`, `plymouth`, `auto-commit`, `portable`, `power-management`
+  - home: `common`, `development`, `llm-agents`, `photo-editing`, `bitwarden`
 
 ## Capability Modules
 
@@ -97,10 +96,6 @@ Home modules are also imported directly by host files.
   - Bitwarden desktop app and CLI (`bw`)
 - `video-editing`
   - `ffmpeg-full`, `davinci-resolve`
-- `hermes-agent`
-  - Hermes CLI, desktop app, and user services: gateway + backend/web dashboard on `http://127.0.0.1:9119`
-  - state in `~/.hermes`; config and API keys are managed live from the app or `hermes config`, not Nix
-  - host needs `users.users.pio.linger = true` so the services outlive the login session
 
 ## Adding a New Host
 

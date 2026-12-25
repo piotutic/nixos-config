@@ -16,7 +16,6 @@
     playerctl
     pavucontrol
     loupe
-    gnome-screenshot
     evince
     unzip
     zip

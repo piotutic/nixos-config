@@ -26,8 +26,7 @@
   environment.systemPackages = [ pkgs.smartmontools ];
 
   # Kill the worst offending cgroup under memory pressure instead of freezing.
-  # User slices cover the Hermes user services; the system slice covers the
-  # GitHub runner and Docker.
+  # The system slice covers Docker.
   systemd.oomd = {
     enable = true;
     enableRootSlice = true;

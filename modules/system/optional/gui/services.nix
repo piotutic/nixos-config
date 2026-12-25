@@ -22,7 +22,9 @@
     openFirewall = true;
   };
 
-  hardware.enableAllFirmware = true;
+  # Not enableAllFirmware: that adds Apple/Broadcom/Xbox-dongle firmware this
+  # laptop does not use, and its FaceTime package can break the build.
+  hardware.enableRedistributableFirmware = true;
   hardware.bluetooth = {
     enable = true;
     powerOnBoot = true;
